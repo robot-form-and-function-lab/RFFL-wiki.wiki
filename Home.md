@@ -9,6 +9,7 @@ This wiki documents the lab’s equipment: what we have, how to use it, and any 
 - [Raise3D E2 (FDM Printer)](Raise3D-E2)
 - [Formlabs Form 3+ (SLA Printer)](Formlabs-Form-3)
 - [Flux BeamBox Pro (Laser Cutter)](Flux-BeamBox-Pro)
+- [Cameo Silhouette (Blade Cutter)](Cameo-Silhouette)
 - [Vacuum Forming Machine](Vacuum-Former)
 - [Soldering Station](Soldering-Station)
 - [Soldering Oven](Soldering-Oven)
