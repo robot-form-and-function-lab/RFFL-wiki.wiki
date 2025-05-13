@@ -26,3 +26,5 @@ This wiki documents the lab’s equipment: what we have, how to use it, and any 
 
 - Pages can include setup instructions, common troubleshooting steps, material settings, or anything else someone might need.
 - If you're adding a new page, keep formatting consistent and descriptive.
+- [Open an issue](https://github.com/RobotFormAndFunction/RFFL-wiki/issues)
+
