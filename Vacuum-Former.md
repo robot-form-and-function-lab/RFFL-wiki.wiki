@@ -21,7 +21,7 @@ Other sources on vacuum forming:
 
 [How to vacuum form and machine a simple buck](https://www.youtube.com/watch?v=v1nqpwdIepQ)
 
-[Comprehensive video on vacuum forming and different plastic thickness](https://www.youtube.com/watch?v=lTy8tsZzT_Q&t=21s)
+[Comprehensive video on vacuum forming and different plastic thickness](https://www.youtube.com/watch?v=lTy8tsZzT_Q&t=21s) Great video on vacuum forming but a little long (40 min) but I highly recommend it
 
 [Large scale vacuum forming](https://www.youtube.com/watch?v=Cacr1WeKOzY)
 
