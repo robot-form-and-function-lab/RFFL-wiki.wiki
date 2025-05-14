@@ -1,8 +1,8 @@
 The vacuum forming machine is a great tool for making thin structures or for making molds for casting.
 
-Vacuum forming works by heating up a thermo plastic (usually styrene) until it's nice and soft then pulling a vacuum on in that sucks the plastic around a buck.  
+Vacuum forming works by heating up a thermo plastic (usually styrene, or PETG) until it's nice and soft then pulling a vacuum on in that sucks the plastic around a buck.  
 
-Our lab currently has clear styrene sheets that have a blue film over them.  
+Our lab currently has clear thermo plastic sheets that have a blue film over them (not sure what type of plastic these are so don't laser cut).  
 
 1. To use cut ~5x5" squares and remove the blue film.  
 2. Place in vacuum former clamp and raise to the first position under the heating element.
