@@ -13,6 +13,7 @@ Our lab currently has clear thermo plastic sheets that have a blue film over the
 You can add vent holes in the buck and coat with corn starch to try and get a better mold.  However try to design shapes without sharp curves and very high aspect rations.  Our vacuum former is probably limited to shapes about 1-1.5" tall.
 
 
+
 **Great video resources:**
 
 [Adam savage using our exact model]
