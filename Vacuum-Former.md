@@ -12,16 +12,17 @@ Our lab currently has clear thermo plastic sheets that have a blue film over the
 
 You can add vent holes in the buck and coat with corn starch to try and get a better mold.  However try to design shapes without sharp curves and very high aspect rations.  Our vacuum former is probably limited to shapes about 1-1.5" tall.
 
-Great video resources:
 
-[Adam savage using our exact model](https://www.youtube.com/watch?v=RWxCvMzvxlQ)
+**Great video resources:**
+[Adam savage using our exact model]
+* https://www.youtube.com/watch?v=RWxCvMzvxlQ
 
-Other sources on vacuum forming:
-
-
-[How to vacuum form and machine a simple buck](https://www.youtube.com/watch?v=v1nqpwdIepQ)
-
-[Comprehensive video on vacuum forming and different plastic thickness](https://www.youtube.com/watch?v=lTy8tsZzT_Q&t=21s) Great video on vacuum forming but a little long (40 min) but I highly recommend it
-
-[Large scale vacuum forming](https://www.youtube.com/watch?v=Cacr1WeKOzY)
+**Other sources on vacuum forming:**
+[How to vacuum form and machine a simple buck]
+* https://www.youtube.com/watch?v=v1nqpwdIepQ
+[Comprehensive video on vacuum forming and different plastic thickness]
+* Great video on vacuum forming but a little long (40 min) but I highly recommend it
+* https://www.youtube.com/watch?v=lTy8tsZzT_Q&t=21s
+[Large scale vacuum forming]
+* https://www.youtube.com/watch?v=Cacr1WeKOzY
 
