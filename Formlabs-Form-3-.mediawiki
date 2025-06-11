@@ -11,10 +11,15 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 * Large surface area prints may break off the print bed due to adhesion forces with the lower surface
 
 == Creating print files ==
-As with all 3D printers, the files must be “sliced” through the printer’s company software in order to properly create the layers. Your file must first be set in **.stl** formatting. This is processed through the company's software and only then uploaded to the printer.
+As with all 3D printers, the files must be “sliced” through the printer’s company software in order to properly create the layers. Your file must first be set in '''.stl''' formatting. This is processed through the company's software and only then uploaded to the printer.
 
-=== Initial Preform Setup ===
-Formlabs' slicing software is called 'Preform' and must be downloaded [https://formlabs.com/software/preform/ here].
+=== Software download ===
+Formlabs' slicing software is called 'Preform' and must be downloaded [https://formlabs.com/software/preform/ here]. It will ask for your information in order to download it. '''You can type anything in the box, no need to actually fill it out <3'''
+
+=== Software use ===
+When opening Preform, 
+
+
 
 
 
