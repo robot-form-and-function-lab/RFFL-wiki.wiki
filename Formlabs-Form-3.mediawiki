@@ -17,9 +17,12 @@ As with all 3D printers, the files must be “sliced” through the printer’s 
 Formlabs' slicing software is called 'Preform' and must be downloaded [https://formlabs.com/software/preform/ here]. It will ask for your information in order to download it. '''You can type anything in the box, no need to actually fill it out <3'''
 
 === Software use ===
-When opening Preform, 
+When opening Preform,
+
+ 
 
 
+![Build Platform Installation](https://github.com/user-attachments/assets/e7132afe-dad3-4f0b-9de8-0dd70df11709)
 
 
 
