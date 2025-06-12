@@ -11,7 +11,7 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 
 
 ***
-***IF YOU HAVE ANY CONCERNS, OR SOMETHING BREAKS, JUST LET SOMEONE KNOW. IT HAPPENS.***
+***IF YOU HAVE ANY CONCERNS, OR SOMETHING BREAKS, LET SOMEONE KNOW. IT HAPPENS.***
 
 **If you get an allergic reaction to the resin, ask a labmate to process your prints for you**
 ***
@@ -186,12 +186,16 @@ If there is debris in the tank, the entire tank will need to be filtered. This i
 If you're doing this for the first time, ask for help.
 
 1. Put on gloves
+1. Separate out many pieces (~15) of paper towel and place them down near the sink (in arms reach)
 1. Get a clean large beaker and place it in the bottom of the sink
    - place tape along the edge to make the opening smaller
 [image]
-1. Separate out many pieces (~15) of paper towel and place them down near the sink (in arms reach)
 1. Get paper filter (from the cabinet below the printer) and place it in the blue rubber funnel. Put both of these in the beaker.
-1. Take out the plastic tank holder and set it nearby. Only place the tank in this (if your arms get tired), never place it on the table or down in the sink.
+
+      <img src="https://github.com/user-attachments/assets/41e51c20-423f-4997-a583-bdefac49184a" width="150">
+
+
+1. Take out the plastic tank case and set it nearby. Only place the tank in this (if your arms get tired), never place it on the table or down in the sink.
 1. Take the build plate out and set it on a stack (~3) of paper towels next to the printer
    - this needs to be removed so no drips fall inside the printer
 [gif]
@@ -203,16 +207,35 @@ If you're doing this for the first time, ask for help.
 1. Once completed, pour the freshly-filtered resin back into the old tank (or a new tank if its sustained damage)
 1. Put the tank into the printer, place the mixer and print bed back in
 1. Clean up the workspace:
-   - wipe up large amounts of resin with a dry paper towel, then clean the remaining sludge with isopropyl alcohol and more paper towel
+   - wipe up large amounts of resin with a dry paper towel, then clean the remaining residue with isopropyl alcohol and more paper towel
    - the beaker will need MULTIPLE dry wipeouts before applying the isopropyl alcohol. Do not apply water to the resin
    - clean any resin off of the tank case and put it back in the cabinets
 
 ## Swapping Materials
 **Use gloves**
-1. Remove and fully clean the print bed with isopropyl alcohol and paper towel
+1. Remove and fully clean the print bed with isopropyl alcohol and paper towel. Let dry and place back in the printer
    - make sure to remove the metal piece and clean below
-1. Take out the plastic tank holder for the current material and the new material. Set them nearby
-1. 
+1. Take out the plastic tank case for the current material and the new material. Set them nearby
+1. Remove current tank and place it in its case. Place new tank in the printer
+   - To remove a tank, pull and lift slightly. You should feel it unlatch; it takes slightly more force than you'd expect.
+   - Check to ensure the printer recognizes the tank
+     - If not, take out and place back in, or shove the tank a little harder
+     - the tanks have chips on the back left that the printer needs to read
+      <img src="https://github.com/user-attachments/assets/41a18ed5-f1de-402a-b77a-664a6a71508e" width="150">
+      <img src="https://github.com/user-attachments/assets/73b44748-8d8d-4457-9008-79a31cfd55e8" width="150">
+
+
+
+1. Shut the cartridge's vent cap on the one in the printer
+[gif]
+1. Remove cartridge (it simply slides out) and place in the new cartridge
+
+      <img src="https://github.com/user-attachments/assets/7b874acc-39f8-461b-8bc7-1817272bbcbe" width="150">
+      <img src="https://github.com/user-attachments/assets/099795b4-0b68-44bd-a720-e2ed4e785f37" width="150">
+
+1. Open the vent cap on the new cartridge
+
+      <img src="https://github.com/user-attachments/assets/8971255b-bdf1-4e6f-93b8-cd7484782462" width="150">
 
 
 
