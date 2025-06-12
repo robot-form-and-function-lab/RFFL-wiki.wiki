@@ -221,8 +221,8 @@ If you're doing this for the first time, ask for help.
    - Check to ensure the printer recognizes the tank
      - If not, take out and place back in, or shove the tank a little harder
      - the tanks have chips on the back left that the printer needs to read
-      <img src="https://github.com/user-attachments/assets/41a18ed5-f1de-402a-b77a-664a6a71508e" width="150">
-      <img src="https://github.com/user-attachments/assets/73b44748-8d8d-4457-9008-79a31cfd55e8" width="150">
+    <img src="https://github.com/user-attachments/assets/41a18ed5-f1de-402a-b77a-664a6a71508e" width="150">
+    <img src="https://github.com/user-attachments/assets/73b44748-8d8d-4457-9008-79a31cfd55e8" width="150">
 
 
 
