@@ -14,23 +14,20 @@ You can add vent holes in the buck and coat with corn starch to try and get a be
 
 
 
-**Great video resources:**
+# Great video on our vacuum former:
 
-[Adam savage using our exact model]
+## [Adam savage using our exact model]
 * https://www.youtube.com/watch?v=RWxCvMzvxlQ
 
-**Other sources on vacuum forming:**
+# General vacuum former information
 
-[How to vacuum form and machine a simple buck]
-
+## [How to vacuum form and machine a simple buck]
 * https://www.youtube.com/watch?v=v1nqpwdIepQ
 
-[Comprehensive video on vacuum forming and different plastic thickness]
-
+## [Comprehensive video on vacuum forming and different plastic thickness]
 * Great video on vacuum forming but a little long (40 min) but I highly recommend it
 * https://www.youtube.com/watch?v=lTy8tsZzT_Q&t=21s
 
-[Large scale vacuum forming]
-
+## [Large scale vacuum forming]
 * https://www.youtube.com/watch?v=Cacr1WeKOzY
 
