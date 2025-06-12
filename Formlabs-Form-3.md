@@ -23,6 +23,7 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
+- [Terminology](#terminology)
 - [Setting up prints](#setting-up-prints)
    * [Software download](#software-download)
    * [Software use](#software-use)
@@ -30,7 +31,7 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 - [Errors During Printing](#errors-during-printing)
 - [Post Processing](#post-processing)
    * [Remove from the printer](#remove-from-the-printer)
-      + [Open the printer cover](#open-the-printer-cover)
+      + [Open the printer lid](#open-the-printer-lid)
       + [Remove the print bed](#remove-the-print-bed)
       + [Remove the part](#remove-the-part)
       + [Replace the print bed](#replace-the-print-bed)
@@ -40,10 +41,16 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
    * [Remove Supports](#remove-supports)
    * [Cure the part](#cure-the-part)
 - [Maintenance](#maintenance)
+   * [Filtering Resin](#filtering-resin)
+   * [Swapping Materials](#swapping-materials)
+- [Diagnosing print failures](#diagnosing-print-failures)
+   * [Complete Failures](#complete-failures)
+   * [Warping](#warping)
 
 <!-- TOC end -->
 
 ***
+<!-- TOC --><a name="terminology"></a>
 # Terminology
 Printer:
 
@@ -121,7 +128,7 @@ Place down a stack of (at least 3) paper towels next to the printer. Do all your
 
 <!-- TOC --><a name="remove-from-the-printer"></a>
 ## Remove from the printer
-<!-- TOC --><a name="open-the-printer-cover"></a>
+<!-- TOC --><a name="open-the-printer-lid"></a>
 ### Open the printer lid
 [will add gifs when the next print is complete]
 <!-- TOC --><a name="remove-the-print-bed"></a>
@@ -211,6 +218,7 @@ If you're doing this for the first time, ask for help.
    - the beaker will need MULTIPLE dry wipeouts before applying the isopropyl alcohol. Do not apply water to the resin
    - clean any resin off of the tank case and put it back in the cabinets
 
+<!-- TOC --><a name="swapping-materials"></a>
 ## Swapping Materials
 **Use gloves**
 1. Remove and fully clean the print bed with isopropyl alcohol and paper towel. Let dry and place back in the printer
@@ -239,13 +247,11 @@ If you're doing this for the first time, ask for help.
 
 
 
+<!-- TOC --><a name="diagnosing-print-failures"></a>
 # Diagnosing print failures
+<!-- TOC --><a name="complete-failures"></a>
 ## Complete Failures
 ###
+<!-- TOC --><a name="warping"></a>
 ## Warping
 ###
-
-
-
-
-
