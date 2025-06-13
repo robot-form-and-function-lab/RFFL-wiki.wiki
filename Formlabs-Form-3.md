@@ -54,19 +54,40 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 # Terminology
 Printer:
 
+<img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="150">
+
+
 Lid:
+
+<img src="https://github.com/user-attachments/assets/858ab9d7-e075-473a-b62e-c5523a84058f" width="150">
 
 Print bed:
 
+<img src="https://github.com/user-attachments/assets/806ac783-ffad-43d6-9f31-ec8fd131c4e7" width="150">
+
 Tank:
+
+<img src="https://github.com/user-attachments/assets/2f445eff-ae90-4149-b315-d0df03633b5e" width="150">
+
+Tank Case:
+
+<img src="https://github.com/user-attachments/assets/85f6adf8-ae04-4e9b-bbc2-cdf92107023d" width="150">
 
 Cartridge:
 
+<img src="https://github.com/user-attachments/assets/fa67619d-fb9e-412d-aa4d-261bb00c512f" width="150">
+
 Wash station:
+
+<img src="https://github.com/user-attachments/assets/2f9748ed-c060-47e9-8095-6ad39d796636" width="150">
 
 Cure station:
 
+<img src="https://github.com/user-attachments/assets/bfd5d349-ba5a-4d8e-9ce4-2424fd9888b8" width="150">
+
 Printer cover:
+
+<img src="https://github.com/user-attachments/assets/96e87f93-7964-4c80-bd5c-91c6dd13c675" width="150">
 
 
 
@@ -236,9 +257,10 @@ If you're doing this for the first time, ask for help.
 
 1. Shut the cartridge's vent cap on the one in the printer
 [gif]
-1. Remove cartridge (it simply slides out) and place in the new cartridge
+1. Remove cartridge (it simply slides out) and place in the new cartridge. If the new cartridge has a plastic cover on the bottom, remove this.
 
       <img src="https://github.com/user-attachments/assets/7b874acc-39f8-461b-8bc7-1817272bbcbe" width="150">
+      <img src="https://github.com/user-attachments/assets/16863a9d-89db-4b05-b878-0e079e9ed60b" width="150">
       <img src="https://github.com/user-attachments/assets/099795b4-0b68-44bd-a720-e2ed4e785f37" width="150">
 
 1. Open the vent cap on the new cartridge
@@ -257,3 +279,11 @@ For most issues, reference this page:
 [Diagnosing a Print Failure](https://support.formlabs.com/s/article/Diagnosing-a-print-failure)
 
 If your Tough 1500 print fails completely, make sure you have your layer settings set to "adaptive"
+
+# What material should I use?
+| Material     | Use Case |
+| ----------- | ----------- |
+| Clear V4      | Rigid translucent parts      |
+| Tough 1500      | Parts which should hold under stress, but mild bending is not a concern       |
+| Elastic 50A   | Flexible rubbery parts        |
+| Silicone 40A      | Extra flexible rubbery parts       |
