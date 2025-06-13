@@ -245,13 +245,15 @@ If you're doing this for the first time, ask for help.
 
       <img src="https://github.com/user-attachments/assets/8971255b-bdf1-4e6f-93b8-cd7484782462" width="150">
 
-
+## Replacing IPA in the wash station
+Refer to Formlabs' guide here:
+[Replacing IPA](https://support.formlabs.com/s/article/Replacing-IPA)
+* The pump is stored in the drawer below the wash station
+* The old IPA should be placed in an empty container, and labeled properly as waste. See guide in the Box folder on how to label waste
 
 <!-- TOC --><a name="diagnosing-print-failures"></a>
 # Diagnosing print failures
-<!-- TOC --><a name="complete-failures"></a>
-## Complete Failures
-###
-<!-- TOC --><a name="warping"></a>
-## Warping
-###
+For most issues, reference this page:
+[Diagnosing a Print Failure](https://support.formlabs.com/s/article/Diagnosing-a-print-failure)
+
+If your Tough 1500 print fails completely, make sure you have your layer settings set to "adaptive"
