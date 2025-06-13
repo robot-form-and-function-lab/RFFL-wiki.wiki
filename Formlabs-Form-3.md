@@ -74,7 +74,8 @@ Tank Case:
 
 Mixer:
 
-[IMAGE HERE]
+<img src="https://github.com/user-attachments/assets/340ffbcb-76e6-4643-a367-29ee29d0ac64" width="150">
+
 
 Cartridge:
 
