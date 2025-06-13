@@ -30,10 +30,6 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
 - [Errors During Printing](#errors-during-printing)
 - [Post Processing](#post-processing)
    * [Remove from the printer](#remove-from-the-printer)
-      + [Open the printer lid](#open-the-printer-lid)
-      + [Remove the print bed](#remove-the-print-bed)
-      + [Remove the part](#remove-the-part)
-      + [Replace the print bed](#replace-the-print-bed)
    * [Wash the part](#wash-the-part)
       + [Most materials:](#most-materials)
       + [For Silicone 40A:](#for-silicone-40a)
@@ -151,23 +147,17 @@ If you come into contact with resin too many times, you _will_ become allergic t
 
 Place down a stack of (at least 3) paper towels next to the printer. Do all your work over it. Clean up any drips of resin with isopropyl alcohol and paper towels.
 
+[will add gifs when the next print is complete]
+
 <!-- TOC --><a name="remove-from-the-printer"></a>
 ## Remove from the printer
-<!-- TOC --><a name="open-the-printer-lid"></a>
-### Open the printer lid
-[will add gifs when the next print is complete]
-<!-- TOC --><a name="remove-the-print-bed"></a>
-### Remove the print bed
-Be careful to not let resin drip onto the counter.
-
-<!-- TOC --><a name="remove-the-part"></a>
-### Remove the part
-If the part is rigid, compress the metal handles.
-
-Remove any remaining parts, and scrape around the edges of where the part resided.
-
-<!-- TOC --><a name="replace-the-print-bed"></a>
-### Replace the print bed
+1. Open the printer lid
+1. Remove the print bed
+   * Be careful to not let resin drip onto the counter.
+1. Remove the part
+   * If the part is rigid, compress the metal handles.
+1. Remove any remaining debris, and scrape around the edges of where the part resided.
+1. Replace the print bed
 
 <!-- TOC --><a name="wash-the-part"></a>
 ## Wash the part
