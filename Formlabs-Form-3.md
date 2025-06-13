@@ -125,7 +125,7 @@ Run "One-Click Setup" by selecting the magic wand, and wait.
 <img src="https://github.com/user-attachments/assets/c57da753-e75d-4194-b31d-457cc1237ab3" width="50">
 
 When this completes, your file is ready to be uploaded. Ensure the printer is clear of previous parts.
-Select **Upload** in the bottom right corner. Once the upload is complete, you may disconnect your computer.
+Select <img src="https://github.com/user-attachments/assets/ac8b1638-3383-4390-a5f0-755f1e373ae0" height="20"> in the bottom right corner. Once the upload is complete, you may disconnect your computer.
 
 <!-- TOC --><a name="customizing-the-print-setup"></a>
 ### Customizing the print setup
