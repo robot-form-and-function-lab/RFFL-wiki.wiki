@@ -72,6 +72,10 @@ Tank Case:
 
 <img src="https://github.com/user-attachments/assets/85f6adf8-ae04-4e9b-bbc2-cdf92107023d" width="150">
 
+Mixer:
+
+[IMAGE HERE]
+
 Cartridge:
 
 <img src="https://github.com/user-attachments/assets/fa67619d-fb9e-412d-aa4d-261bb00c512f" width="150">
