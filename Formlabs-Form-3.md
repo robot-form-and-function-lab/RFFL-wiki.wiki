@@ -191,6 +191,9 @@ Spin the right knob to select time (in minutes) and push in to start. Push it ag
 
 Typically, **3-5 minutes** is all that is needed for small parts. Note that the longer a piece is left in, the more brittle it will become
 
+For Silicone 40A:
+"Place the newly washed parts in a beaker with glass water and place this directly into your [curing machine]. Curing should be done at 60C for 45 min."
+
 <!-- TOC --><a name="maintenance"></a>
 # Maintenance
 Note:
