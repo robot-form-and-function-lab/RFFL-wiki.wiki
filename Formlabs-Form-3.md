@@ -180,6 +180,7 @@ See the Formlabs guide [here](https://support.formlabs.com/s/article/Silicone-40
 <!-- TOC --><a name="remove-supports"></a>
 ## Remove Supports
 **Wear gloves and safety glasses**
+Use clippers/nippers to remove supports or break off by hand
 
 
 <!-- TOC --><a name="cure-the-part"></a>
