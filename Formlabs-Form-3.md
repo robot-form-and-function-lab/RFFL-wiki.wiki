@@ -156,12 +156,18 @@ Place down a stack of (at least 3) paper towels next to the printer. Do all your
    * Be careful to not let resin drip onto the counter.
 1. Remove the part
    * If the part is rigid, compress the metal handles.
+
+      <img src="https://github.com/user-attachments/assets/5956ce76-ea76-42da-ba0a-d8fd0d7ec0a0" width="150">
+
+
 1. Remove any remaining debris, and scrape around the edges of where the part resided.
 1. Replace the print bed
 
 <!-- TOC --><a name="wash-the-part"></a>
 ## Wash the part
 <!-- TOC --><a name="most-materials"></a>
+<img src="https://github.com/user-attachments/assets/2f9748ed-c060-47e9-8095-6ad39d796636" width="150">
+
 ### Most materials:
 Place printed components in the wash/bath.
 | Material     | Wash time |
@@ -185,6 +191,8 @@ Use clippers/nippers to remove supports or break off by hand
 
 <!-- TOC --><a name="cure-the-part"></a>
 ## Cure the part
+<img src="https://github.com/user-attachments/assets/bfd5d349-ba5a-4d8e-9ce4-2424fd9888b8" height="50">
+
 Curing a part involves exposing it to UV light (similar to the laser in the printer) to make the material more rigid. Not all parts/materials need to be cured and it will depend on your application.
 
 The cure station will usually be in the fume hood. There is a switch on the back to turn it on. Make sure to press the button on the front so that the station is set to "cure", and not "wash".
