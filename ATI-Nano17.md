@@ -15,12 +15,20 @@ aaaa
 
 ## Hardware
 
-Range and resolution for F/T Sensor nano17 SI-25-0.25:
+### Working (briefly)
+
+### Range and resolution for F/T Sensor nano17 SI-25-0.25:
 
 | **SI-25-0.25** 	| **Range** 	| **Resolution** 	|
 |----------------	|-----------	|----------------	|
 | **Fx, Fy**     	| 25 N      	| 1/160 N        	|
 | **Fz**         	| 35 N      	| 1/160 N        	|
 | **Tx,Ty,Tz**   	| 250 Nmm   	| 1/32 Nmm       	|
+
+### Equipment components
+
+
+### Nomenclature (Axis-ToolSide-MountSide)
+
 
 ## Software 
