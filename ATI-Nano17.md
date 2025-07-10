@@ -7,10 +7,10 @@ aaaa
 # Table of Contents
 <!-- TOC start -->
 
-- [ Hardware]  (https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
-    * [Working]    (https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
-- [Second section] (https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#software)
-- [Third section]  (#third_section)
+- [ Hardware](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
+    * [Working](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
+- [Second section](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#software)
+- [Third section](#third_section)
 
 <!-- TOC end -->
 
