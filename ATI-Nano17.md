@@ -15,7 +15,8 @@ aaaa
 
 ## Hardware
 
-[Metric Caliberation]
+Range and resolution for F/T Sensor nano17 SI-25-0.25:
+
 | **SI-25-0.25** 	| **Range** 	| **Resolution** 	|
 |----------------	|-----------	|----------------	|
 | **Fx, Fy**     	| 25 N      	| 1/160 N        	|
