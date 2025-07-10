@@ -8,7 +8,7 @@ aaaa
 <!-- TOC start -->
 
 - [First section](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
-    * [Working](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
+    - [Working](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
 - [Second section](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#software)
 - [Third section](#third_section)
 
