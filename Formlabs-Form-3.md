@@ -147,7 +147,6 @@ If you come into contact with resin too many times, you _will_ become allergic t
 
 Place down a stack of (at least 3) paper towels next to the printer. Do all your work over it. Clean up any drips of resin with isopropyl alcohol and paper towels.
 
-[will add gifs when the next print is complete]
 
 <!-- TOC --><a name="remove-from-the-printer"></a>
 ## Remove from the printer
@@ -161,6 +160,11 @@ Place down a stack of (at least 3) paper towels next to the printer. Do all your
 
 
 1. Remove any remaining debris, and scrape around the edges of where the part resided.
+
+      <img src="https://github.com/user-attachments/assets/6b5042d2-ffe3-4480-9866-3e7bfa8502cc" width="150">
+      <img src="https://github.com/user-attachments/assets/9f3280cb-7803-4535-aa78-83345d596f15" width="150">
+
+
 1. Replace the print bed
 
 <!-- TOC --><a name="wash-the-part"></a>
