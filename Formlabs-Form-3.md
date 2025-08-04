@@ -195,7 +195,7 @@ Use clippers/nippers to remove supports or break off by hand
 
 <!-- TOC --><a name="cure-the-part"></a>
 ## Cure the part
-<img src="https://github.com/user-attachments/assets/bfd5d349-ba5a-4d8e-9ce4-2424fd9888b8" height="50">
+<img src="https://github.com/user-attachments/assets/bfd5d349-ba5a-4d8e-9ce4-2424fd9888b8" width="150">
 
 Curing a part involves exposing it to UV light (similar to the laser in the printer) to make the material more rigid. Not all parts/materials need to be cured and it will depend on your application.
 
