@@ -4,6 +4,19 @@
 
 # Uploading slicer files
 
+# Using the right-side print extruder
+You will need to set up a custom template for each material that you wish to use the right-side extruder with. This only needs to be set up once each, and then you can simply select it when you go to print.
+
+## Steps for first-time template creation:
+1. Begin by making a copy of the current material's settings
+<img src="https://github.com/user-attachments/assets/1bb43a61-fc77-468e-882d-45b5f11759ec" height="200">
+<img src="https://github.com/user-attachments/assets/59a496f8-55c7-4ad6-9ce4-5c4bc72764a8" height="200">
+<img src="https://github.com/user-attachments/assets/b2634c67-50d9-4751-a9f1-7de610cc7941" height="200">
+
+1. In the advanced settings, make these edits:
+
+
+
 # Adding a New Material Template
 [(link to official guide)](https://www.raise3d.com/academy/how-to-import-slicing-profile-to-ideamaker-from-ideamaker-library/)
 
