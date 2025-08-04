@@ -41,6 +41,7 @@ Resin printers are ideal for high fidelity and small parts.  A few things to con
    * [Replacing IPA in the wash station](#replacing-ipa-in-the-wash-station)
 - [Diagnosing print failures](#diagnosing-print-failures)
 - [What material should I use?](#what-material-should-i-use)
+- [Coloring Prints](#coloring-prints)
 
 <!-- TOC end -->
 
@@ -169,9 +170,9 @@ Place down a stack of (at least 3) paper towels next to the printer. Do all your
 
 <!-- TOC --><a name="wash-the-part"></a>
 ## Wash the part
-<!-- TOC --><a name="most-materials"></a>
 <img src="https://github.com/user-attachments/assets/2f9748ed-c060-47e9-8095-6ad39d796636" width="150">
 
+<!-- TOC --><a name="most-materials"></a>
 ### Most materials:
 Place printed components in the wash/bath.
 | Material     | Wash time |
@@ -299,3 +300,8 @@ If your Tough 1500 print fails completely, make sure you have your layer setting
 | Tough 1500      | Parts which should hold under stress, but mild bending is not a concern       |
 | Elastic 50A   | Flexible rubbery parts        |
 | Silicone 40A      | Extra flexible rubbery parts       |
+
+<!-- TOC --><a name="coloring-prints"></a>
+# Coloring Prints
+Note that this is an estimation, and is outside the intended use of resins
+For Elastic 50A: 30ml ink per cartridge resin
