@@ -15,6 +15,9 @@ You will need to set up a custom template for each material that you wish to use
 
 1. In the advanced settings, make these edits:
 
+Extruder tab:
+<img src="https://github.com/user-attachments/assets/283e3494-b32c-4088-b16d-33f061f1471f" width="400">
+
 
 
 # Adding a New Material Template
