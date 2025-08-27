@@ -1,4 +1,12 @@
 # Introduction
+The Raise3D E2 is a Fused Deposition Modeling (FDM) 3D printer. It uses spools of filament that it slowly feeds in, melts, and places precisely in lines, one layer at a time. It builds models upwards from a base.
+
+FDM printers are ideal for fast prototyping.  A few things to consider when using this printer:
+* FDM printers use infill which can be modified to have differing densities.
+* Prints require support and are typically strongest when dimensions are aligned vertically or horizontally.
+* High aspect ratio prints build better vertically
+* Materials are available and can be changed, but the spools will need to be swapped between prints (the most common material is PLA)
+* Large surface area prints may break off the print bed due to adhesion forces with the lower surface
 
 # Creating files to print (slicing)
 
