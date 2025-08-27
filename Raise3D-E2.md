@@ -20,7 +20,8 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 1. Import File
 2. Select all objects and click the wrench on the left to set the extruder for each
 
-<img src="https://github.com/user-attachments/assets/8113b91b-889f-4af1-a4dc-6589518481f4" height="300">
+<img src="https://github.com/user-attachments/assets/c00b7222-290a-4eb0-b329-4a3c63327e9a" height="300">
+
 
 
 
