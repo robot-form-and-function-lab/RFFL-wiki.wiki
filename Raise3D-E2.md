@@ -26,7 +26,7 @@ Infill Tab:
 
 Support Tab:
 
-To change the settings, you must enable support. You can disable 'Generate Support' immediately after
+- To change the settings, you must enable support. You can disable 'Generate Support' immediately after
 
 <img src="https://github.com/user-attachments/assets/b8cb45bb-d34f-4cb6-8e98-252899fd0360" width="700">
 
@@ -35,7 +35,7 @@ To change the settings, you must enable support. You can disable 'Generate Suppo
 
 Platform Additions Tab:
 
-To change the settings, you must enable 'Raft with Brim'. You can disable or change immediately after
+- To change the settings, you must enable 'Raft with Brim'. You can disable or change immediately after
 
 <img src="https://github.com/user-attachments/assets/2be62875-29de-471c-9910-ce298f650a94" width="700">
 
