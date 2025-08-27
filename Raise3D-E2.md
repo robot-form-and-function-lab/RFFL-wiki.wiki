@@ -13,11 +13,37 @@ You will need to set up a custom template for each material that you wish to use
 <img src="https://github.com/user-attachments/assets/59a496f8-55c7-4ad6-9ce4-5c4bc72764a8" height="200">
 <img src="https://github.com/user-attachments/assets/b2634c67-50d9-4751-a9f1-7de610cc7941" height="200">
 
-1. In the advanced settings, make these edits:
+2. In the advanced settings, make these edits:
 
-Extruder tab:
-<img src="https://github.com/user-attachments/assets/283e3494-b32c-4088-b16d-33f061f1471f" width="400">
+Extruder Tab:
 
+<img src="https://github.com/user-attachments/assets/f4583ad3-63d6-4677-a0a1-20010375805d" width="700">
+
+Infill Tab:
+
+<img src="https://github.com/user-attachments/assets/b56b451b-357c-4454-9251-ab3480911e56" width="700">
+
+Support Tab:
+
+To change the settings, you must enable support. You can disable 'Generate Support' immediately after
+
+<img src="https://github.com/user-attachments/assets/b8cb45bb-d34f-4cb6-8e98-252899fd0360" width="700">
+
+<img src="https://github.com/user-attachments/assets/831848f6-5314-42a5-9f5e-09ca8c2dadde" width="700">
+
+Platform Additions Tab:
+
+To change the settings, you must enable 'Raft with Brim'. You can disable or change immediately after
+
+<img src="https://github.com/user-attachments/assets/2be62875-29de-471c-9910-ce298f650a94" width="700">
+
+Ooze Tab:
+
+<img src="https://github.com/user-attachments/assets/b12bb0e9-2c2a-46f9-aa79-988c630c1c36" width="700">
+
+3. Select 'OK'
+
+4. Now your template is complete, select it when you wish to print
 
 
 # Adding a New Material Template
