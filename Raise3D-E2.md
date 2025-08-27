@@ -23,6 +23,7 @@ Infill Tab:
 
 <img src="https://github.com/user-attachments/assets/b56b451b-357c-4454-9251-ab3480911e56" width="700">
 
+
 Support Tab:
 
 To change the settings, you must enable support. You can disable 'Generate Support' immediately after
@@ -31,11 +32,13 @@ To change the settings, you must enable support. You can disable 'Generate Suppo
 
 <img src="https://github.com/user-attachments/assets/831848f6-5314-42a5-9f5e-09ca8c2dadde" width="700">
 
+
 Platform Additions Tab:
 
 To change the settings, you must enable 'Raft with Brim'. You can disable or change immediately after
 
 <img src="https://github.com/user-attachments/assets/2be62875-29de-471c-9910-ce298f650a94" width="700">
+
 
 Ooze Tab:
 
@@ -44,6 +47,8 @@ Ooze Tab:
 3. Select 'OK'
 
 4. Now your template is complete, select it when you wish to print
+<img src="https://github.com/user-attachments/assets/a37e1324-5e68-4e15-80a6-2a78f33ce5ac" width="300">
+
 
 
 # Adding a New Material Template
