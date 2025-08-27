@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/c100ba07-f4ed-4788-bfc8-476fbfe2e142" width="500">
+
 # Introduction
 The Raise3D E2 is a Fused Deposition Modeling (FDM) 3D printer. It uses spools of filament that it slowly feeds in, melts, and places precisely in lines, one layer at a time. It builds models upwards from a base.
 
