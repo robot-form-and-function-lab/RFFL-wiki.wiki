@@ -10,7 +10,13 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 * Materials are available and can be changed, but the spools will need to be swapped between prints (the most common material is PLA)
 * Large surface area prints may break off the print bed due to adhesion forces with the lower surface
 
+# Software
+
+# Download and First Use
+
+
 # Creating files to print (slicing)
+
 
 # Uploading slicer files
 
