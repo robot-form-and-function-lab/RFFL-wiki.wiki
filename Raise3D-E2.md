@@ -11,10 +11,10 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 * Large surface area prints may break off the print bed due to adhesion forces with the lower surface
 
 # Setting Up Prints
-
+As with all 3D printers, the files must be “sliced” through the printer’s company software in order to properly create the layers. Your file must first be set in .stl formatting. This is processed through the company's software and only then uploaded to the printer.
 
 ## Software Download and First Use
-
+Raise3D's slicing software is called 'IdeaMaker' and must be downloaded [here](https://www.raise3d.com/download/). When starting up the software, you can skip the initial printer/material questions it asks [CHECK ON THIS]
 
 ## Creating files to print (slicing)
 1. Import File
