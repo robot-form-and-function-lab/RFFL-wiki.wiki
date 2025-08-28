@@ -47,12 +47,27 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 
 
 
-## Uploading slicer files
+# Uploading slicer files
+1. Turn on the printer (switch on the back right side, reach far)
 
-## Using the right-side print extruder
+2. Place USB in the slot on top
+
+3. Follow these selections on the screen
+<img src="https://github.com/user-attachments/assets/1e18b36a-8387-47f7-9e35-5785a884afc6" height="100">
+<img src="https://github.com/user-attachments/assets/98fde3b8-a15f-4c2e-b7c7-09284c94b137" height="100">
+<img src="https://github.com/user-attachments/assets/411426aa-1771-4c8c-a99c-0f47f9c6b163" height="100">
+
+
+4. Find your file and select "Print"
+
+# Errors During Printing
+
+
+
+# Using the right-side print extruder
 You will need to set up a custom template for each material that you wish to use the right-side extruder with. This only needs to be set up once each, and then you can simply select it when you go to print.
 
-### Steps for first-time template creation:
+## Steps for first-time template creation:
 1. Begin by making a copy of the current material's settings
 <img src="https://github.com/user-attachments/assets/1bb43a61-fc77-468e-882d-45b5f11759ec" height="200">
 <img src="https://github.com/user-attachments/assets/59a496f8-55c7-4ad6-9ce4-5c4bc72764a8" height="200">
@@ -97,7 +112,7 @@ Ooze Tab:
 
 To ensure that the object will print with only using the right side extruder, be sure to check the slicing preview to ensure that no filament (0g) is used by the left-hand extruder.
 
-## Adding a New Material Template
+# Adding a New Material Template
 [(link to official guide)](https://www.raise3d.com/academy/how-to-import-slicing-profile-to-ideamaker-from-ideamaker-library/)
 
 
