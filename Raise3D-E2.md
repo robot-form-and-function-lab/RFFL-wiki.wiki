@@ -95,7 +95,7 @@ Ooze Tab:
 <img src="https://github.com/user-attachments/assets/a37e1324-5e68-4e15-80a6-2a78f33ce5ac" width="300">
 
 
-To ensure that the object will print with only using the right side extruder, be sure to check the slicer preview [LINK TO OTHER SECTION] to ensure that no filament (0g) is used by the left-hand extruder.
+To ensure that the object will print with only using the right side extruder, be sure to check the slicing preview to ensure that no filament (0g) is used by the left-hand extruder.
 
 ## Adding a New Material Template
 [(link to official guide)](https://www.raise3d.com/academy/how-to-import-slicing-profile-to-ideamaker-from-ideamaker-library/)
