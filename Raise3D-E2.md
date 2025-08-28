@@ -18,7 +18,7 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 - [Setting Up Prints](#setting-up-prints)
    * [Software Download and First Use](#software-download-and-first-use)
    * [Creating files to print (slicing)](#creating-files-to-print-slicing)
-- [Uploading slicer files](#uploading-slicer-files)
+- [Uploading Slicer Files](#uploading-slicer-files)
 - [Errors During Printing](#errors-during-printing)
 - [Using the right-side print extruder](#using-the-right-side-print-extruder)
    * [Steps for first-time template creation:](#steps-for-first-time-template-creation)
@@ -69,7 +69,7 @@ Raise3D's slicing software is called 'IdeaMaker' and must be downloaded [here](h
 
 
 <!-- TOC --><a name="uploading-slicer-files"></a>
-# Uploading slicer files
+# Uploading Slicer Files
 1. Turn on the printer (switch on the back right side, reach far)
 
 2. Place USB in the slot on top
