@@ -53,15 +53,20 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 2. Place USB in the slot on top
 
 3. Follow these selections on the screen
-<img src="https://github.com/user-attachments/assets/1e18b36a-8387-47f7-9e35-5785a884afc6" height="100">
-<img src="https://github.com/user-attachments/assets/98fde3b8-a15f-4c2e-b7c7-09284c94b137" height="100">
-<img src="https://github.com/user-attachments/assets/411426aa-1771-4c8c-a99c-0f47f9c6b163" height="100">
+<img src="https://github.com/user-attachments/assets/9e99b812-d293-46ab-b9a7-3826cd0a4871" height="150">
+<img src="https://github.com/user-attachments/assets/b838bf26-52f2-4621-b6f3-d0b4a4fb9e22" height="150">
+<img src="https://github.com/user-attachments/assets/be8953cc-8767-4d1c-8daa-e5bb29380bba" height="150">
+
 
 
 4. Find your file and select "Print"
 
 # Errors During Printing
-
+- Most printing issues are noticeable in the first 15 minutes of a print. Wait around after starting one to ensure that the print begins properly.
+    * If a print is not stopped early, much material can be wasted
+- If a nozzle is clogged, try deloading and loading the filament. If this doesn't work, the clog will need to be cleared manually
+    * See: https://support.raise3d.com/E2/how-to-remove-the-jam-20-1147.html
+- Some printing problems (print completes, but is warped) require dehumidifying the material
 
 
 # Using the right-side print extruder
