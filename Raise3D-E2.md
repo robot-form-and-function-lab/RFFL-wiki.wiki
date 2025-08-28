@@ -29,7 +29,22 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 
 <img src="https://github.com/user-attachments/assets/c00b7222-290a-4eb0-b329-4a3c63327e9a" height="300">
 
-3. 
+4. Select the 'Edit' pencil button on the right to modify slicing settings
+
+<img src="https://github.com/user-attachments/assets/c9261870-cd62-4a69-97bc-cbbb43720c4e" height="200">
+
+5. Select "Start Slicing"
+<img src="https://github.com/user-attachments/assets/498b9518-f951-446e-88ab-5c98a7e7a736" height="50">
+
+- once loaded, show the "print preview" to make sure everything is as you prefer
+
+
+
+
+6. Export file to a USB device
+- There should be a USB stick in the printer at all times. remove this and place your files onto it in a personal folder
+
+
 
 
 ## Uploading slicer files
