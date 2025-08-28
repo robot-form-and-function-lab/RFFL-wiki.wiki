@@ -18,11 +18,18 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 
 ## Creating files to print (slicing)
 1. Import File
-2. Select all objects and click the wrench on the left to set the extruder for each
+2. Use the "Move" and "Rotate" options at the top to adjust parts' orientations and layout
+- All of the other options can typically be safely ignored
+- Supports will be created when slicing and can be modified in those settings
+
+<img src="https://github.com/user-attachments/assets/47204523-79f8-4db6-8bf0-be25fc87cd82" height="200">
+<img src="https://github.com/user-attachments/assets/078a518d-9274-4727-8015-78eb6a9eddee" height="200">
+
+3. Select all objects and click the wrench on the left to set the extruder for each
 
 <img src="https://github.com/user-attachments/assets/c00b7222-290a-4eb0-b329-4a3c63327e9a" height="300">
 
-
+3. 
 
 
 ## Uploading slicer files
