@@ -22,8 +22,8 @@ FDM printers are ideal for fast prototyping.  A few things to consider when usin
 - All of the other options can typically be safely ignored
 - Supports will be created when slicing and can be modified in those settings
 
-<img src="https://github.com/user-attachments/assets/47204523-79f8-4db6-8bf0-be25fc87cd82" height="200">
-<img src="https://github.com/user-attachments/assets/078a518d-9274-4727-8015-78eb6a9eddee" height="200">
+<img src="https://github.com/user-attachments/assets/47204523-79f8-4db6-8bf0-be25fc87cd82" height="300">
+<img src="https://github.com/user-attachments/assets/078a518d-9274-4727-8015-78eb6a9eddee" height="300">
 
 3. Select all objects and click the wrench on the left to set the extruder for each
 
