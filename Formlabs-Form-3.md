@@ -1,3 +1,5 @@
+<img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
 # Introduction
 The Form 3+ is a Low Force Stereolithography (LFS) 3D printer. It is similar to other stereolithography (SLA) printers in that it uses a laser to cure (solidify) liquid resin in layers. The solid build plate is dipped into a flexible resin vat, and layers are added up one-by-one. The prints will appear "upside down" in comparison to FDM printers.
 
