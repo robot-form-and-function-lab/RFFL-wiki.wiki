@@ -11,7 +11,9 @@ Follow these steps to safely and successfully use the Flux laser cutter:
 
 1. Press the large power button on the front of the laser cutter.
 * button
-      <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+***
+<img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
 
 1. Launch Beambox Software
 Import Your File
