@@ -12,7 +12,7 @@ Follow these steps to safely and successfully use the Flux laser cutter:
 1. Press the large power button on the front of the laser cutter.
    * button
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
 
 1. Launch Beambox Software
    * Log into the connected computer
@@ -22,17 +22,23 @@ Follow these steps to safely and successfully use the Flux laser cutter:
 
 1. Import Your File
    * Drag and drop your .dxf file into the workspace
-   * Verify that the scaling is correct
-   * Ensure all parts appear as expected (especially curves and text)
+    
+    <img width="600"  alt="Drag_Drop" src="https://github.com/user-attachments/assets/16fd5bde-78fc-4927-8b0d-da677dfe05ba" />
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   * Verify that the scaling is correct  
+
+    <img width="600"  alt="Scaling" src="https://github.com/user-attachments/assets/c7cf2de9-323d-478d-a676-fdd80fb958e2" />
+
+   * Ensure all parts appear as expected 
+
+
 
 1. Prepare the Cutting Material
    * Select your material (e.g., plywood, acrylic, cardboard)
    * Place it flat on the laser cutter bed
    * For alignment: push the material flush against the bottom-left corner of the bed. This allows for consistent placement during re-cuts.
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Focus the Laser
    * Manually move the laser head above your material
@@ -40,7 +46,7 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * Turn the focus knob until the spacer just touches the material
    * Flip the spacer back up
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Use the Camera Tool
    * Click the camera icon in Beambox
@@ -49,14 +55,14 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * Draw a rectangle over the workspace area you'd like photographed
    * The camera will capture and display this area in the software
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Position Your Design
    * Once the camera finishes scanning, click the camera icon again to exit the tool
    * Move your part into the captured workspace in Beambox
    * Ensure it fits well within the material bounds
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Set Cutting Parameters
    In the right panel of Beambox:
@@ -64,14 +70,14 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * Set the appropriate cutting speed and power level
    * Double-check settings before proceeding
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Start the Job
    * Click the Play (▶️) icon in the top-right corner
    * A confirmation window will appear
    * Click Start to begin cutting
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
 
 1. Monitor the First Pass
    * Watch the laser during the first few seconds
@@ -79,7 +85,6 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * If the flashes are too bright, the laser may be cutting into the metal bed.
      Press STOP IMMEDIATELY! and check the focus or settings
 
-  <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
    
 1. Second Pass (if necessary)
    If the laser didn’t cut all the way through:
