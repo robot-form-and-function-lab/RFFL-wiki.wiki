@@ -1,16 +1,19 @@
 # Laser Cutter Uses
-The laser cutter is an excellent tool for rapid part development. Relative to the other manufacturing (3d printing) the laser cutter can finish a task in minutes! 
+The laser cutter is an excellent tool for rapid part prototyping and manufacturing. Compared to other methods like 3D printing, the laser cutter can complete jobs in a matter of minutes—ideal for flat, 2D components like panels, frames, or templates.
 
-While laser cutter is faster the part must be designed for at the start. All parts must be planner! 
+Important: All parts must be planar (2D) to be cut on the laser cutter. Make sure this is accounted for in your part design from the start.
 
 # Accepted Files
 The software for the laser cutter is extremely versatile and accepts many different file types. The dxf filetype is ideal because the scaling of the part is properly maintained when transferred into the software.
 
-# Instructions
-Below are the procedures for using the Flux laser cutter. However, feel free to ask any grad students for help if you are uncomfortable.
+# Operating Instructions
+Follow these steps to safely and successfully use the Flux laser cutter:
 
-1. Turn on the laser cutter by pressing the big button
-1. Log into the computer and start the Beam box software
+1. Press the large power button on the front of the laser cutter.
+<img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Launch Beambox Software
+
 1. Drag and drop your printing file into the printing space and check the scaling was maintained
 1. Pull out desired material for cutting and lay it flat on the cutting bed of the laser cutter. It is highly suggested for the material to be flush to the conner of the cutting bed so the material can be placed the exact same spot in the event of p
 1. Physically move the cutter probe over the area you intend to cut from and flip the spacer down. 
