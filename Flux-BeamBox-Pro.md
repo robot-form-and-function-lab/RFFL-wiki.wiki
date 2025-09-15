@@ -20,16 +20,84 @@ Follow these steps to safely and successfully use the Flux laser cutter:
 
    <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
 
-1. Drag and drop your printing file into the printing space and check the scaling was maintained
-1. Pull out desired material for cutting and lay it flat on the cutting bed of the laser cutter. It is highly suggested for the material to be flush to the conner of the cutting bed so the material can be placed the exact same spot in the event of p
-1. Physically move the cutter probe over the area you intend to cut from and flip the spacer down. 
-1. Twist the knob until the spacer is touching the material - Now the laser focal distance is properly set
-1. In the Beam box software click the camera icon. The printer will now hone the cutting probe. DO NOT attempt to physically move it now the motors are active! In the software now draw a box in the cutting space. The cutter probe will now take pictures of that area and display them in the software.
-1. When an appropriate workspace has been pictured exit the camera tool by clicking the camera icon again. 
-1. Highlight what you intend to cut and move it to the space you just photographed 
-1. In the right window make sure the cutting power and speed are set to the appropriate material. 
-1. In the top right of the program click the play icon and wait for the program to open a pop-up menu
-1. Click starts!
-1. Watch the laser for a little. Look for little burst of light. This is the laser hitting the cutting bed. You want little flashes of light because they indicate the laser has made it through the material. If the light is oppressively bright then the laser is burning the cutting bed and should be **IMMEDIATELY STOPPED!!!**
+1. Import Your File
+   * Drag and drop your .dxf file into the workspace
+   * Verify that the scaling is correct
+   * Ensure all parts appear as expected (especially curves and text)
 
- In the event the laser cutter did not make it through the material simply re-execute the cutting procedure for a second pass. 
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Prepare the Cutting Material
+   * Select your material (e.g., plywood, acrylic, cardboard)
+   * Place it flat on the laser cutter bed
+   * For alignment: push the material flush against the bottom-left corner of the bed. This allows for consistent placement during re-cuts.
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Focus the Laser
+   * Manually move the laser head above your material
+   * Flip down the focusing spacer from the head
+   * Turn the focus knob until the spacer just touches the material
+   * Flip the spacer back up
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Use the Camera Tool
+   * Click the camera icon in Beambox
+   * The laser head will home itself and begin scanning
+   * Do not touch or move the laser head during this step
+   * Draw a rectangle over the workspace area you'd like photographed
+   * The camera will capture and display this area in the software
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Position Your Design
+   * Once the camera finishes scanning, click the camera icon again to exit the tool
+   * Move your part into the captured workspace in Beambox
+   * Ensure it fits well within the material bounds
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Set Cutting Parameters
+   In the right panel of Beambox:
+   * Select the correct material type (e.g., wood, acrylic, cardboard)
+   * Set the appropriate cutting speed and power level
+   * Double-check settings before proceeding
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Start the Job
+   * Click the Play (▶️) icon in the top-right corner
+   * A confirmation window will appear
+   * Click Start to begin cutting
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+
+1. Monitor the First Pass
+   * Watch the laser during the first few seconds
+   * Look for small flashes of light—these indicate the laser has cut through the material
+   * If the flashes are too bright, the laser may be cutting into the metal bed.
+     Press STOP IMMEDIATELY! and check the focus or settings
+
+  <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   
+1. Second Pass (if necessary)
+   If the laser didn’t cut all the way through:
+   * Without moving the material or the part in software, simply run the job again
+   * You may optionally reduce the speed or slightly increase the power for better penetration
+
+# Tips for Best Results
+  * Always use flat, clean material
+  * Double-check your file scaling and orientation before cutting
+  * Run a test cut (small shape) on a scrap before your main design
+  * Never leave the laser cutter unattended while it's running
+
+# Safety First!
+   * Do not use unknown materials—some may release toxic fumes
+   * If there's smoke or fire, press STOP
+   
+
+
+
+
+
