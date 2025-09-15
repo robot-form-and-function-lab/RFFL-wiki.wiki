@@ -15,7 +15,10 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
 
 1. Launch Beambox Software
-Import Your File
+   * Log into the connected computer
+   * Open the Beambox software
+
+   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
 
 1. Drag and drop your printing file into the printing space and check the scaling was maintained
 1. Pull out desired material for cutting and lay it flat on the cutting bed of the laser cutter. It is highly suggested for the material to be flush to the conner of the cutting bed so the material can be placed the exact same spot in the event of p
