@@ -18,7 +18,7 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * Log into the connected computer
    * Open the Beambox software
 
-   <img src="https://github.com/user-attachments/assets/be93b745-d44b-4079-96b3-e1e50f276b71" width="400">
+   <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/1c7b435b-4fb8-4d7c-9eb5-37ed9b9caa56" />
 
 1. Import Your File
    * Drag and drop your .dxf file into the workspace
