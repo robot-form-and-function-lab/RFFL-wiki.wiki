@@ -25,7 +25,7 @@ Follow these steps to safely and successfully use the Flux laser cutter:
     
     <img width="600"  alt="Drag_Drop" src="https://github.com/user-attachments/assets/16fd5bde-78fc-4927-8b0d-da677dfe05ba" />
 
-   * Verify that the scaling is correct  
+   * Verify that the scaling is correct to the units the the dxf file was saved as. The example below was saved in inches so the scaling to mm is 25.4
 
     <img width="600"  alt="Scaling" src="https://github.com/user-attachments/assets/c7cf2de9-323d-478d-a676-fdd80fb958e2" />
 
@@ -101,7 +101,9 @@ Follow these steps to safely and successfully use the Flux laser cutter:
    * Do not use unknown materials—some may release toxic fumes
    * If there's smoke or fire, press STOP
    
-
+# Rules of Use
+   * Failure to maintain safety procedures or destruction of the laser cutter in anyway will not be tolerated and access to the laser cutter will be revoked
+   * The operation of the laser cutter is the user's responsibility and damages incurred will be replaced by the user!  
 
 
 
