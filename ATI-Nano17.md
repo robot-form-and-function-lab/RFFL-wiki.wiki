@@ -31,6 +31,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 - Nano17 has manufactured bolt patterns both on the tool side and the mount side. Refer to the "ATI Nano17 Drawings.pdf" on the box for the Pitch Circle Diameter (PCD) and bolt dimensions needed to design the fixture. 
 
 -> Figure: Specification drawing <-
+
 -> Upload CAD Model <-
 
 
