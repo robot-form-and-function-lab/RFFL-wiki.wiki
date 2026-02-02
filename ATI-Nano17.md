@@ -26,12 +26,13 @@ The transducer (which converts force and torque into signals) is connected to th
 -> Figure: depicting the tool side and mount side <-
 
 The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
-.
 
 - The Mount side is fixed to a datum, rigidly ensuring a fixed base, whereas the tool side is attached to the quantity of interest (e.g., a spring, fixture, etc.).
-- Nano17 have manudacture bolt patterns both on the tool side and the mount side 
+- Nano17 has manufactured bolt patterns both on the tool side and the mount side. Refer to the "ATI Nano17 Drawings.pdf" on the box for the Pitch Circle Diameter (PCD) and bolt dimensions needed to design the fixture. 
 
-### Working (briefly)
+-> Figure: Specification drawing <-
+-> Upload CAD Model <-
+
 
 ### Range and resolution for F/T Sensor nano17 SI-25-0.25:
 
@@ -40,6 +41,10 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 | **Fx, Fy**     	| 25 N      	| 1/160 N        	|
 | **Fz**         	| 35 N      	| 1/160 N        	|
 | **Tx,Ty,Tz**   	| 250 Nmm   	| 1/32 Nmm       	|
+
+
+### Working (briefly)
+
 
 ### Equipment components
 
