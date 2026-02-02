@@ -17,8 +17,19 @@ The ATI Nano17 force sensor can be used for small-scale force measurement as lon
 <!-- TOC end -->
 
 ## Hardware
+
+-> Figure: showing all the hardware <-
+
 The transducer (which converts force and torque into signals) is connected to the power supply box, which in turn is connected to the data acquisition system (DAQ). The DAQ converts the signal obtained from the transducer into a readable form, such as Newtons. The USB cable from the DAQ is connected to the computer. ATI provides its own software for F/T sensors, available for download from its website or from the lab's Box folder. Ensure NI Max is installed on your system prior to connecting the force sensor. 
 
+### Nomenclature (Axis-ToolSide-MountSide)
+-> Figure: depicting the tool side and mount side <-
+
+The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
+.
+
+- The Mount side is fixed to a datum, rigidly ensuring a fixed base, whereas the tool side is attached to the quantity of interest (e.g., a spring, fixture, etc.).
+- Nano17 have manudacture bolt patterns both on the tool side and the mount side 
 
 ### Working (briefly)
 
@@ -33,7 +44,7 @@ The transducer (which converts force and torque into signals) is connected to th
 ### Equipment components
 
 
-### Nomenclature (Axis-ToolSide-MountSide)
 
 
-## Software 
+
+## Software __
