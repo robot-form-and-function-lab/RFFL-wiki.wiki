@@ -1,3 +1,14 @@
+
+# Table of Contents
+<!-- TOC start -->
+- [Introduction](#Introduction)
+- [Hardware](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
+- [Nomenclature](#Nomenclature)
+- [Range and Resolution](#Range-and-resolution)
+- [Software](#Software)
+
+<!-- TOC end -->
+
 # Introduction
 
 -> Intro Figure <-
@@ -6,23 +17,13 @@ Nano17 is a multi-axis Force/Torque sensor that measures all six components of f
 The ATI Nano17 force sensor can be used for small-scale force measurement as long as the measured force remains within the maximum limit, as shown in the table below. The transducer's operating principle is based on Newton's third law, which measures the reaction forces and torques applied to it in both tension and compression. 
 
 
-# Table of Contents
-<!-- TOC start -->
-
-- [ Hardware](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
-    * [Working](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
-- [Second section](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#software)
-- [Range and Resolution](#Range-and-resolution)
-
-<!-- TOC end -->
-
 ## Hardware
 
 -> Figure: showing all the hardware <-
 
 The transducer (which converts force and torque into signals) is connected to the power supply box, which in turn is connected to the data acquisition system (DAQ). The DAQ converts the signal obtained from the transducer into a readable form, such as Newtons. The USB cable from the DAQ is connected to the computer. ATI provides its own software for F/T sensors, available for download from its website or from the lab's Box folder. Ensure NI Max is installed on your system prior to connecting the force sensor. 
 
-### Nomenclature (Axis-ToolSide-MountSide)
+## Nomenclature
 -> Figure: depicting the tool side and mount side <-
 
 The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
@@ -35,7 +36,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 -> Upload CAD Model <-
 
 
-### Range and resolution:
+## Range and resolution:
 
 | **SI-25-0.25** 	| **Range** 	| **Resolution** 	|
 |----------------	|-----------	|----------------	|
@@ -45,13 +46,13 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 
 _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
-### Working (briefly)
+## Software
 
-
-### Equipment components
-
-
+## Working (briefly)
 
 
 
-## Software __
+
+
+
+
