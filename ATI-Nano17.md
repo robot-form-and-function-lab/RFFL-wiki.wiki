@@ -49,7 +49,7 @@ _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
 ## Software
 
-<img src="Media (Force Sensor)/ATIDAQ Software_1.jpg" width="300" />
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_1.jpg" width="300" />
 
 
 
