@@ -12,7 +12,7 @@ The ATI Nano17 force sensor can be used for small-scale force measurement as lon
 - [ Hardware](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#hardware)
     * [Working](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17/_edit#working-briefly)
 - [Second section](https://github.com/RobotFormAndFunction/RFFL-wiki/wiki/ATI-Nano17#software)
-- [Range and Resolution]()
+- [Range and Resolution](#Range-and-resolution-for-F/T-Sensor-nano17-SI-25-0.25)
 
 <!-- TOC end -->
 
