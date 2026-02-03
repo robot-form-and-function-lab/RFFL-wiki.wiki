@@ -47,7 +47,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 | **Fz**         	| 35 N      	| 1/160 N        	|
 | **Tx,Ty,Tz**   	| 250 Nmm   	| 1/32 Nmm       	|
 
-_Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
+_Table 4.1: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
 ## Software
 > [!Note]
