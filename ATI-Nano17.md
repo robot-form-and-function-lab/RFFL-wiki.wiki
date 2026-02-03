@@ -73,9 +73,9 @@ _Figure 5.3: ATIDAQFT Tools._
 
 
 
-# Precautions
-- Ensure the maximum force exerted by the system falls under the limit of the force sensor, i.e., 25 N in x and y direction, and 35 N in z-direction.
-- Always connect the force sensor to the computer before fastening the bolts between the transducer and the fixture, and make sure you are monitoring the reading so as not to damage the transducer while securing the bolts
-- The fixture designed should be symmetric to the centerline passing through the force sensor. Asymmetric loading results in higher forces than the applied force. 
+# [!Cautions]
+> Ensure the maximum force exerted by the system falls under the limit of the force sensor, i.e., 25 N in x and y direction, and 35 N in z-direction.
+> Always connect the force sensor to the computer before fastening the bolts between the transducer and the fixture, and make sure you are monitoring the reading so as not to damage the transducer while securing the bolts
+> The fixture designed should be symmetric to the centerline passing through the force sensor. Asymmetric loading results in higher forces than the applied force. 
 
 
