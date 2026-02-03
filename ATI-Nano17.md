@@ -48,17 +48,24 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
 ## Software
+> If using a personal computer, install "ATIDAQFT.Net", the installer is also available in the Box folder, or you can [download](https://www.ati-ia.com/Library/download.aspx) the software from the official website
+
+The lab computer has the software install search for "ATIDAQFT.Net" and open the application. The startup application should look like the window shown in Figure 5.1. 
+
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_1.jpg" width="400" />
+_Figure 5.1: ATIDAQFT.Net application start-up page._
 
 - describe img1
 
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_2.jpg" width="400" />
+_Figure 5.2: ATIDAQFT Options._
 
 - describe img2
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_3.jpg" width="400" />
+_Figure 5.3: ATIDAQFT Tools._
 
 - describe img3
 
