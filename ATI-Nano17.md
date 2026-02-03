@@ -56,6 +56,8 @@ _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 The lab computer has the software install search for "ATIDAQFT.Net" and open the application. The startup application should look like the window shown in Figure 5.1. 
 
 
+***
+
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_1.jpg" width="400" />
 
 _Figure 5.1: ATIDAQFT.Net application start-up page._
