@@ -7,7 +7,8 @@
 - [Range and Resolution](#Range-and-resolution)
 - [Software](#Software)
 - [Working](#Working)
-- [Precautions](#Precautions)
+
+<!-- [Caution](#Caution) Commented out -->
 
 <!-- TOC end -->
 
@@ -35,6 +36,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 
 -> Figure: Specification drawing <-
 
+> [!Note]
 > [Click here](https://www.ati-ia.com/products/ft/ft_models.aspx?id=Nano17) to redirect to the official website for specification drawing and CAD model
 
 ## Range and resolution:
@@ -48,6 +50,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
 ## Software
+> [!Note]
 > If using a personal computer, install "ATIDAQFT.Net", the installer is also available in the Box folder, or you can [download](https://www.ati-ia.com/Library/download.aspx) the software from the official website
 
 The lab computer has the software install search for "ATIDAQFT.Net" and open the application. The startup application should look like the window shown in Figure 5.1. 
@@ -73,7 +76,7 @@ _Figure 5.3: ATIDAQFT Tools._
 
 
 
-> [!Cautions]
+> [!Caution]
 > Ensure the maximum force exerted by the system falls under the limit of the force sensor, i.e., 25 N in x and y direction, and 35 N in z-direction.
 > Always connect the force sensor to the computer before fastening the bolts between the transducer and the fixture, and make sure you are monitoring the reading so as not to damage the transducer while securing the bolts
 > The fixture designed should be symmetric to the centerline passing through the force sensor. Asymmetric loading results in higher forces than the applied force. 
