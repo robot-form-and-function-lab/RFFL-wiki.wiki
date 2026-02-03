@@ -36,7 +36,7 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 -> Figure: Specification drawing <-
 
 -> Upload CAD Model <-
-
+[Link](https://www.ati-ia.com/products/ft/ft_models.aspx?id=Nano17)
 
 ## Range and resolution:
 
