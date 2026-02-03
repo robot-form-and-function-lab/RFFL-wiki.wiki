@@ -6,7 +6,7 @@
 - [Nomenclature](#Nomenclature)
 - [Range and Resolution](#Range-and-resolution)
 - [Software](#Software)
-- [Working](#Working)
+- [Sample Setup](#Sample-Setup)
 
 <!-- [Caution](#Caution) Commented out -->
 
@@ -60,29 +60,46 @@ The lab computer has the software install search for "ATIDAQFT.Net" and open the
 
 _Figure 5.1: ATIDAQFT.Net application start-up page._
 
-- describe img1
+- Click on ```File``` from the menu bar, go to ```Load Calibration```, this should open a browser window where you will have to load the calibration file (which is available in the Box folder) 
+- When connected, you should be able to see values in the box in front of Fx, Fy, Fz, Tx, Ty, and Tz.
+- ```Bias``` and ```Unbias``` buttons could be used to reset the values to zero. Bias the readings at the start of recording data.
 
+
+***
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_2.jpg" width="400" />
 
+
 _Figure 5.2: ATIDAQFT Options._
 
-- describe img2
+- Click on ```Options``` from the menu bar, which will open a drop-down menu.
+  - Select ```F/T Sensor Options``` to open ```Calibration Options``` window where you can select the desired unit of measurement, such as Newton, kilo-Newton, grams, etc
+  - Select ```DAQ Device Options``` to open ```DAQ Hardware Options``` window. 
+    - Make sure your ```Device Name``` matches the name from NI MAX. By default, the system should be named "Dev1", "Dev2", and so on, in the order of the previously connected NI devices. 
+    - Type a required ```Sample Rate``` and ```Averaging Level```. A sample rate of 100 and an averaging level of 10 would record 100 data points per second across all six axes, with each recorded point computed as a running average of 10 values.
+
+***
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_3.jpg" width="400" />
 
 _Figure 5.3: ATIDAQFT Tools._
 
-- describe img3
+- Click on ```Tools``` from the menu bar, which will open a drop-down menu.
+  - Select ``` Data Collection``` from the drop-down menu to open the data collection window. Click on the ellipses and navigate to the folder to save your recorded data and assign a name. All the results are exported to a ```.csv``` file by default. Click on ```Start``` to start recording. _Ensure that each experiment is saved as a separate file with a new filename. If a new filename is not assigned, the new recorded value will be overwritten in the previous file, and previous recorded data WILL BE LOST._ 
+  - Select ``` Calibration Info``` from the drop-down menu, which will open a window displaying the calibration matrix.
 
-## Working
+## Sample Setup
+- aaa
+- aaa
 
 
+
+***
 
 > [!Caution]
 > - Ensure the maximum force exerted by the system falls under the limit of the force sensor, i.e., 25 N in x and y direction, and 35 N in z-direction.
->
 > - Always connect the force sensor to the computer before fastening the bolts between the transducer and the fixture, and make sure you are monitoring the reading so as not to damage the transducer while securing the bolts
 > - The fixture should be symmetric about the centerline passing through the force sensor. Asymmetric loading results in higher forces than the applied force. 
-
-
+> - ```Bias``` and reset the force and torque values to zero at the start of the experiment.
+> - Ensure that the ```Device Name``` under ```Options``` > ```F/T Sensor Options``` of ATIDAQFT application matches the Device name in NI Max Application.
+> -  Ensure to assign a new filename in ```Tools``` > ```Data Collection``` > ```Filename``` before each experiment. If a new file name is not assigned before each recording, ATIDAFT will overwrite the previous file's data. 
