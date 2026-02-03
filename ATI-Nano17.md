@@ -6,6 +6,8 @@
 - [Nomenclature](#Nomenclature)
 - [Range and Resolution](#Range-and-resolution)
 - [Software](#Software)
+- [Working](#Working)
+- [Precautions](#Precautions)
 
 <!-- TOC end -->
 
@@ -48,11 +50,13 @@ _Table: Range and resolution for F/T Sensor nano17 SI-25-0.25_
 
 ## Software
 
-## Working (briefly)
+## Working
 
 
 
-
-
+# Precautions
+- Ensure the maximum force exerted by the system falls under the limit of the force sensor, i.e., 25 N in x and y direction, and 35 N in z-direction.
+- Always connect the force sensor to the computer before fastening the bolts between the transducer and the fixture, and make sure you are monitoring the reading so as not to damage the transducer while securing the bolts
+- The fixture designed should be symmetric to the centerline passing through the force sensor. Asymmetric loading results in higher forces than the applied force. 
 
 
