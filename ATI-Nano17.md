@@ -57,17 +57,20 @@ The lab computer has the software install search for "ATIDAQFT.Net" and open the
 
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_1.jpg" width="400" />
+
 _Figure 5.1: ATIDAQFT.Net application start-up page._
 
 - describe img1
 
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_2.jpg" width="400" />
+
 _Figure 5.2: ATIDAQFT Options._
 
 - describe img2
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_3.jpg" width="400" />
+
 _Figure 5.3: ATIDAQFT Tools._
 
 - describe img3
