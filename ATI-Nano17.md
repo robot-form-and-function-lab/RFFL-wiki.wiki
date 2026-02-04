@@ -30,6 +30,9 @@ The ATI Nano17 force sensor can be used for small-scale force measurement as lon
 The transducer (which converts force and torque into signals) is connected to the power supply box, which in turn is connected to the data acquisition system (DAQ). The DAQ converts the signal obtained from the transducer into a readable form, such as Newtons. The USB cable from the DAQ is connected to the computer. ATI provides its own software for F/T sensors, available for download from its website or from the lab's Box folder. Ensure NI Max is installed on your system prior to connecting the force sensor. 
 
 ## Nomenclature
+
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Tool_and_Mount_side.png" width="200" />
+
 -> Figure: depicting the tool side and mount side <-
 
 The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
@@ -94,6 +97,9 @@ _Figure 5.3: ATIDAQFT Tools._
   - Select ``` Calibration Info``` from the drop-down menu, which will open a window displaying the calibration matrix.
 
 ## Sample Setup
+
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Example_Setup.png" width="200" />
+
 - aaa
 - aaa
 
