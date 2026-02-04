@@ -15,6 +15,10 @@
 # Introduction
 
 -> Intro Figure <-
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/first_pic.jpeg" width="400" />
+
+
+
 
 Nano17 is a multi-axis Force/Torque sensor that measures all six components of force and torque, namely Fx, Fy, Fz, Tx, Ty, and Tz.
 The ATI Nano17 force sensor can be used for small-scale force measurement as long as the measured force remains within the maximum limit, as shown in the table below. The transducer's operating principle is based on Newton's third law, which measures the reaction forces and torques applied to it in both tension and compression. 
