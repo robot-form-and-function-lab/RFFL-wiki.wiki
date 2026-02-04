@@ -33,7 +33,7 @@ The transducer (which converts force and torque into signals) is connected to th
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Tool_and_Mount_side.png" width="600" />
 
-_ Figure 3.1: Nano17 E Transducer _
+_ Figure 3.1: Nano17 E Transducer._
 
 The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
 
