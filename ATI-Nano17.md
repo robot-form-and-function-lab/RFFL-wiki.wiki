@@ -33,12 +33,13 @@ The transducer (which converts force and torque into signals) is connected to th
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Tool_and_Mount_side.png" width="600" />
 
--> Figure: depicting the tool side and mount side <-
+_ Figure 3.1: Nano17 E Transducer _
 
 The transducer has a cylindrical body with two flat surfaces: the bottom face is the _mount side_, and the top face is the _tool side_.
 
-- The Mount side is fixed to a datum, rigidly ensuring a fixed base, whereas the tool side is attached to the quantity of interest (e.g., a spring, fixture, etc.).
+- The Mount side is fixed to a datum (As shown in Figure 3.1, the transducer is mounted to a 3D printed fixture, which could be mounted to the optical table), rigidly ensuring a fixed base, whereas the tool side is attached to the quantity of interest (e.g., a spring, fixture, etc.).
 - Nano17 has manufactured bolt patterns both on the tool side and the mount side. Refer to the "ATI Nano17 Drawings.pdf" on the box for the Pitch Circle Diameter (PCD) and bolt dimensions needed to design the fixture. 
+- The longitudinal axis represents the z-direction and measures the forces applied along +/- z-axis. Two orthogonal lines with respect to the z-axis represent the x and y axes as shown in Figure 3.1. An etching can be found on the cylindrical surface marking x and y direction for the convenience of positioning the sensor. 
 
 -> Figure: Specification drawing <-
 
