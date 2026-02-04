@@ -99,6 +99,7 @@ _Figure 5.3: ATIDAQFT Tools._
 ## Sample Setup
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Example_Setup.png" width="800" />
+
 _Figure 6.1: Sample Setup_
 
 - Figure 6.1 represents an example of an experimental setup designed to measure the uniaxial force of a polymer.
