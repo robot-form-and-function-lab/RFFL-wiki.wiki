@@ -99,9 +99,11 @@ _Figure 5.3: ATIDAQFT Tools._
 ## Sample Setup
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Example_Setup.png" width="800" />
+_Figure 6.1: Sample Setup_
 
-- aaa
-- aaa
+- Figure 6.1 represents an example of an experimental setup designed to measure the uniaxial force of a polymer.
+- The mount side of the sensor is bolted to a 3D printed fixture, which is bolted to the optical table, whereas the top side is bolted to an acrylic mounting plate used to clamp the sample to be measured.
+- Panel A shows a isotmetric view, whereas panel B shows a side view of the setup. The sample is aligned along the positive x-axis, and the force is measured along the x-axis during extension. 
 
 
 
