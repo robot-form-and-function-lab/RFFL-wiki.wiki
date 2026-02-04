@@ -41,7 +41,6 @@ The transducer has a cylindrical body with two flat surfaces: the bottom face is
 - Nano17 has manufactured bolt patterns both on the tool side and the mount side. Refer to the "ATI Nano17 Drawings.pdf" on the box for the Pitch Circle Diameter (PCD) and bolt dimensions needed to design the fixture. 
 - The longitudinal axis represents the z-direction and measures the forces applied along +/- z-axis. Two orthogonal lines with respect to the z-axis represent the x and y axes as shown in Figure 3.1. An etching can be found on the cylindrical surface marking x and y direction for the convenience of positioning the sensor. 
 
-<!-- -> Figure: Specification drawing  >
 
 > [!Note]
 > [Click here](https://www.ati-ia.com/products/ft/ft_models.aspx?id=Nano17) to redirect to the official website for specification drawing and CAD model
