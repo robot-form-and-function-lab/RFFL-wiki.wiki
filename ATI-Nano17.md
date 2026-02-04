@@ -31,7 +31,7 @@ The transducer (which converts force and torque into signals) is connected to th
 
 ## Nomenclature
 
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Tool_and_Mount_side.png" width="200" />
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Tool_and_Mount_side.png" width="600" />
 
 -> Figure: depicting the tool side and mount side <-
 
@@ -98,7 +98,7 @@ _Figure 5.3: ATIDAQFT Tools._
 
 ## Sample Setup
 
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Example_Setup.png" width="200" />
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/Upload_Example_Setup.png" width="600" />
 
 - aaa
 - aaa
