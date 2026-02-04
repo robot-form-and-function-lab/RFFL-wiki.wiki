@@ -16,8 +16,7 @@
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/first_pic1.jpeg" width="200" />
 
-Figure 1.1: ATI Nano17 force sensor
-
+_Figure 1.1: ATI Nano17 force sensor_
 
 
 Nano17 is a multi-axis Force/Torque sensor that measures all six components of force and torque, namely Fx, Fy, Fz, Tx, Ty, and Tz.
