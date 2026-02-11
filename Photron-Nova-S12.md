@@ -3,6 +3,7 @@
 
 - [Introduction](#Introduction)
 - [Hardware](#Hardware)
+- [Specification](#Specification)
 - [Tripod](#Tripod)
 - [Software](#Software)
 - [Sample Setup](#Sample-Setup)
@@ -15,6 +16,9 @@ Figure 1.1: High Speed Camera
 
 # Hardware
 
+# Specification
+
+Figure 3.1 : Camera Specificaltion
 
 # Tripod
 
