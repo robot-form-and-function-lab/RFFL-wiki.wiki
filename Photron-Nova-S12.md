@@ -143,3 +143,6 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 > [!Caution]
 > - The minimum required connections to use the HSC are the power cable plugged into the `DC-IN` port, and the LAN cable in the `Gigabit Ethernet` port.
 > - For higher frame-rate settings, ambient light is insufficient; you will need to provide a constant DC source centered in the camera's field of view. For frame rate ~10,000 fps, you might require two DC light sources for full field illumination.
+> - If the tripod mount is tilted so as to adjust the camera to the specified angle, there is a possibility that the camera would topple itself due to its weight, ensure the stability of the camera either by,
+>      1. Changing the angle of the tripod legs or 
+>      2. Adding a counterweight to the opposite end to balance the camera (such situation arise when camera is angled at 90 degrees)
