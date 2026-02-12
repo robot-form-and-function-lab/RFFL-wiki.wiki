@@ -49,6 +49,15 @@ _Figure 3.1: Camera Specification_
 
 # Tripod
 
+## Set up tripod legs
+
+
+## Camera mount
+
+
+## Lens mount
+
+
 
 # Software
 
