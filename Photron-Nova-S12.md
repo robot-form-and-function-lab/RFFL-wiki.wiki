@@ -53,6 +53,7 @@ _Figure 5.1: PFV title screen_
 
 PFV is software used to control Photron FASTCAM high-speed cameras from a PC. If using on a personal computer, ensure you install `PFV4` or the latest version of the software. Alternatively, the lab computer is equipped with the software.
 
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="100" />
 
 
 # Sample Setup
