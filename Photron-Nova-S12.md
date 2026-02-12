@@ -13,6 +13,7 @@
 # Introduction
 Figure 1.1: High Speed Camera
 
+Photron FASTCAM NovaS12 is a high-speed camera capable of recording up to 12,800 frames per second (fps) at a full frame resolution of 1024x1024 pixels. The maximum allowable frame rate is 1,000,000, however, the frame resolution decreases beyond 12,800 fps.
 
 # Hardware
 
