@@ -28,6 +28,12 @@ _Figure: 2.1: Hardware_
 
 Figure 2.1 illustrates the minimum connection required to use the camera. The power chord connected to the power adapter is plugged into the `DC IN` port, and one end of the LAN (Gigabit Ethernet) cable is plugged into the `Gigabit Ethernet` port of the camera, and the other end is connected to the computer. Ensure the `PFV4` software is installed on your computer to control the camera. 
 
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/connecting%20a%20video%20monitor.png" width="100" />
+
+_Figure 2.2: Connecting a video monitor_
+
+Figure 2.2 illustrates an `HD-SDI` port that can be used to connect to an external monitor using a BNC cable for high definition serial digital output. This connection is optional, and it can be used to externally monitor the recording. 
+
 # Specification
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/Specification.jpg" width="100" />
