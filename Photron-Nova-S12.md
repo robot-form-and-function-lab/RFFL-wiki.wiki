@@ -16,9 +16,16 @@ Figure 1.1: High Speed Camera
 
 # Hardware
 
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/Hardware.jpg" width="100" />
+
+_Figure: 2.1: Hardware_
+
+
 # Specification
 
-Figure 3.1 : Camera Specificaltion
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/Specification.jpg" width="100" />
+
+_Figure 3.1: Camera Specification_
 
 # Tripod
 
