@@ -7,7 +7,7 @@
 - [Tripod](#Tripod)
 - [Software](#Software)
   - [Trigger Mode](#Trigger-Mode)
-  - [PFV Cycle](#PFV-Cycle)
+  - [PFV Cycle Overview](#PFV-Cycle-Overview)
 - [Sample Setup](#Sample-Setup)
 
 <!-- TOC end -->
@@ -125,7 +125,7 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 >[!Note]
 > The selection of the Trigger Mode is primarily subject to the fact that the start time of the event is (1) known beforehand (use `Start` trigger), (2) partially known (use `Center` trigger), or (3) unknown (use `End` trigger)
 
-## PFV Cycle
+## PFV Cycle Overview
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
 >
 > _Figure 5.4: PFV cycle_
