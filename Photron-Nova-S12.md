@@ -16,7 +16,7 @@
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/HSC_intro_pic.PNG" width="300" />
 
-_Figure 1.1: High Speed Camera_
+_Figure 1.1: Photron Nova S12 High Speed Camera_
 
 Photron FASTCAM NovaS12 is a high-speed camera capable of recording up to 12,800 frames per second (fps) at a full frame resolution of 1024x1024 pixels. The maximum allowable frame rate is 1,000,000; however, frame resolution drops above 12,800 fps. The camera body contains an IC that can record uncompressed high-speed images. The camera is equipped with a video output terminal to display video/images on a video monitor; a Gigabit Ethernet port, connected to a computer for camera control and image/video export; and an input/output terminal that supports external synchronization signals, trigger signals, and IRIG time code. The terminals mentioned above are shown in Figure 1.2.
 
