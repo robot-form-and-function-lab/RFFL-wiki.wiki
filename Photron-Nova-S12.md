@@ -6,6 +6,7 @@
 - [Specification](#Specification)
 - [Tripod](#Tripod)
 - [Software](#Software)
+  - [Trigger Mode](#Trigger-Mode)
 - [Sample Setup](#Sample-Setup)
 
 <!-- TOC end -->
@@ -77,6 +78,8 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 > - Trigger mode selection is very important and should be chosen on a case-by-case basis. For example 'Start' trigger mode is the simplest, where the frames will be captured as soon as you hit Record-Ready. As soon as the user presses 'Ready', the camera will start recording the frames.
 > - However, the `End` trigger stores frames recorded before the user presses 'Ready'. For instance, notice in Figure 5.3, as soon as the user hit `Record` button, a bar on top-left corner goes green that means camera is capturing all the motion within its field of vision and as soon as the user hits `Ready` it will store the alst 2 sec of frames (the duration of recording will change depending upon the `Frame rate`).
 > - Once the desired frames are selected, hit `Save` (as shown in Figure 5.1) to open a dialogue box displaying export options.
+
+## Trigger Mode
 
 
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
