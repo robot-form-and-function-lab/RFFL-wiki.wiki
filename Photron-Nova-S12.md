@@ -53,13 +53,13 @@ _Figure 3.1: Camera Specification_
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_tripod%20angle.gif" width="400" />
 
 > - Tripod has three knobs to adjust the angle around the longitudinal, transverse, or vertical axis.
-> - knobs offer a fine change when rotated at the end, or a major change when the whole knob is rotated.
+> - Rotating knobs offer a fine change when rotated at the end, or a drastic change when the whole knob is rotated.
 > - When observed from the top, you should see a water bubble level in the top head to align with the horizontal surface.
 
 ## Camera mount
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_camera_mount.gif" width="400" />
  
->- Align the mount at the bottom of the camera with the one on top of the tripod, as shown in the GIF above, then press down. You should hear a "click" as the lever lock engages, and the camera is secured to the tripod.
+>- Align the mount at the bottom of the camera with the one on top of the tripod, as shown in the GIF above, then press down. You should hear a "click" as the lever lock engages, securing the camera to the tripod.
 > - To remove the camera from the tripod, hold the camera with one hand and pull the lever down while pressing the button (silver colored). The mount should disengage itself. 
 
 ## Lens mount
