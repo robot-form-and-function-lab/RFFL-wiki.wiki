@@ -34,6 +34,9 @@ _Figure 2.2: Connecting a video monitor_
 
 Figure 2.2 illustrates an `HD-SDI` port that can be used to connect to an external monitor using a BNC cable for high definition serial digital output. This connection is optional, and it can be used to externally monitor the recording. 
 
+>[!Note]
+> Please refer to the `Hardware Manual` available in the Box folder for additional information. 
+
 # Specification
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/Specification.jpg" width="100" />
