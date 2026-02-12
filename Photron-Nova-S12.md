@@ -132,7 +132,7 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 > Figure 5.4 shows an overview of the cycle utilizing the Photron Nova S12 high-speed camera. Connect your computer to the camera, open the `PFV` application, adjust the camera's field of view to the desired settings, and press `Record` and `Ready`. Export and save the captured frames and repeat.
 
 # Sample Setup
-
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/sample_setup.jpg" width="600" />
 
 
 > [!Note]
