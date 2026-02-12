@@ -80,12 +80,20 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 > - Once the desired frames are selected, hit `Save` (as shown in Figure 5.1) to open a dialogue box displaying export options.
 
 ## Trigger Mode
+
 ### Start mode
+><img src="" width="600" />
+Recording starts at the trigger input time (i.e., when the user presses 'Record' &rarr `Ready`), which is preferred when the event start time is known in advance.
+> - Recording will continue until the maximum camera memory is reached.
 
 
 ### Center mode
+> <img src="" width="600" />
+> - 
 
 ### End mode
+><img src="" width="600" />
+>
 
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
 >
