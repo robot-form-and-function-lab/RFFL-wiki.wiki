@@ -80,7 +80,12 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 > - Once the desired frames are selected, hit `Save` (as shown in Figure 5.1) to open a dialogue box displaying export options.
 
 ## Trigger Mode
+### Start mode
 
+
+### Center mode
+
+### End mode
 
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
 >
