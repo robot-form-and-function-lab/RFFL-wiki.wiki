@@ -52,11 +52,6 @@ _Figure 3.1: Camera Specification_
 # Sample Setup
 
 
-''''''''''' SAMPLE IMG  ''''''''''' 
-
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(Force%20Sensor)/ATIDAQ%20Software_2.jpg" width="10" />
-
-'''''''''''' ''''''''''' ''''''''''' 
 
 > [!Note]
 > Note 1:
