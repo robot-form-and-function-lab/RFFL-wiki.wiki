@@ -62,6 +62,11 @@ _Figure 5.2: PFV cycle_
 
 _Figure 5.3: Function Panel_
 
+
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_example_trigger_end.gif" width="800" />
+_Figure 5.4: Example record with end trigger_
+
+
 # Sample Setup
 
 
