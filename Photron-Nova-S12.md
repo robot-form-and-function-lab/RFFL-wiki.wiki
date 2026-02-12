@@ -7,6 +7,7 @@
 - [Tripod](#Tripod)
 - [Software](#Software)
   - [Trigger Mode](#Trigger-Mode)
+  - [PFV Cycle](#PFV-Cycle)
 - [Sample Setup](#Sample-Setup)
 
 <!-- TOC end -->
@@ -20,6 +21,7 @@ Photron FASTCAM NovaS12 is a high-speed camera capable of recording up to 12,800
 
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/Camera%20ports.jpg" width="600" />
 
+_Figure 1.2: Camera ports_
 
 # Hardware
 
@@ -62,7 +64,7 @@ PFV is software that controls Photron FASTCAM high-speed cameras from a PC. If u
 
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_frame_rate_shutter_resolution_trigger.gif" width="800" />
 >
->_Figure 5.2: Function Panel - `LIVE` Interface_
+>_Figure 5.2: (GIF) Function Panel - `LIVE` Interface_
 > - Figure 5.2 displays the `LIVE` interface of the `PFV4`.
 > - The function panels shown on the right side of Figure 5.2 provide the controls for `Frame rate`, `Shutter speed`, `Resolution`, `Lens control`, `Trigger model`, etc
 > - Once the desired frame rate is selected, press the `Record` button. 
@@ -72,7 +74,7 @@ PFV is software that controls Photron FASTCAM high-speed cameras from a PC. If u
 
 ><img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_example_trigger_end.gif" width="800" />
 >
->_Figure 5.3: Example record with end trigger_
+>_Figure 5.3: (GIF) Example record with end trigger_
 Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to capture frames.
 > - Figure 5.3 illustrates an example of recording a video at 5000 fps with an `End` Trigger mode.
 > - Trigger mode selection is very important and should be chosen on a case-by-case basis. For example 'Start' trigger mode is the simplest, where the frames will be captured as soon as you hit Record-Ready. As soon as the user presses 'Ready', the camera will start recording the frames.
@@ -82,19 +84,29 @@ Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to
 ## Trigger Mode
 
 ### Start mode
-><img src="" width="600" />
-Recording starts at the trigger input time (i.e., when the user presses 'Record' &rarr `Ready`), which is preferred when the event start time is known in advance.
+><img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/mode_start.png" width="600" />
+>
+> - Recording starts at the trigger input time (i.e., when the user presses `Record` &rarr; `Ready`), which is preferred when the event start time is known in advance.
 > - Recording will continue until the maximum camera memory is reached.
 
 
 ### Center mode
-> <img src="" width="600" />
-> - 
+> <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/mode_center.png" width="600" />
+>
+> - Camera captures the images before and after the trigger input (i.e., when the user presses `Record` camera starts capturing the images as soon as the user hits `Ready`, the images before and after triggering `Ready` will be recorded and saved)
+> - This mode is suitable for recording before and after an event.
 
 ### End mode
-><img src="" width="600" />
+><img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/mode_end.png" width="600" />
 >
+>- This mode is suitable for recording events whose start time is unknown or difficult to predict.
+> - As soon as the user presses `Record`, the camera enters an endless recording state, and upon pressing `Ready`, the last frames will be saved. 
+> - For instance, a camera can record for 2 sec at 1000 fps, which is 2000 frames in total. Hitting `Record` will push the camera to an endless recording loop, and upon pressing `Ready`, the last 2000 frames will be saved, which is the last 2 seconds. 
 
+>[!Note]
+> The selection of the Trigger Mode is primarily subject to the fact that the start time of the event is (1) known beforehand (use `Start` trigger), (2) partially known (use `Center` trigger), or (3) unknown (use `End` trigger)
+
+## PFV Cycle
 > <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
 >
 > _Figure 5.4: PFV cycle_
