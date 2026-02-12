@@ -53,9 +53,11 @@ _Figure 3.1: Camera Specification_
 
 
 ## Camera mount
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_camera_mount.gif" width="400" />
 
 
 ## Lens mount
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_LensMountcompressed.gif" width="400" />
 
 
 
