@@ -47,26 +47,40 @@ _Figure 3.1: Camera Specification_
 
 
 # Software
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV%20title%20screen.png" width="600" />
-
-_Figure 5.1: PFV title screen_
 
 PFV is software that controls Photron FASTCAM high-speed cameras from a PC. If using on a personal computer, ensure you install `PFV4` or the latest version of the software. Alternatively, the lab computer is equipped with the software.
 
+> <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV%20title%20screen.png" width="600" />
+>
+>_Figure 5.1: PFV title screen_
+> Once you open the `PFV4`, you should see a title screen as shown in Figure 5.1 (this particular screen represents the `MEMORY` interface).
+> - The `LIVE` button in the title bar (on top) will display the primary controls for adjusting frame rate and resolution (as shown in the snippet titled `LIVE` on the right side of the image), and for capturing video (which is at the bottom, as shown in Figure 5.2). 
+> - The `MEMORY` button in the title bar will display controls to trim the desired frames from undesirable ones (as shown in the `Playback Bar`). Once you have trimmed the frames, click `Save` in the bottom-right corner to export the video or individual frames. 
+> 
+
+
+> <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_frame_rate_shutter_resolution_trigger.gif" width="800" />
+>
+>_Figure 5.2: Function Panel - `LIVE` Interface_
+> - Figure 5.2 displays the `LIVE` interface of the `PFV4`.
+> - The function panels shown on the right side of Figure 5.2 provide the controls for `Frame rate`, `Shutter speed`, `Resolution`, `Lens control`, `Trigger model`, etc
+> - Once the desired frame rate is selected, press the `Record` button. 
+
+
+
+
+><img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_example_trigger_end.gif" width="800" />
+>
+>_Figure 5.3: Example record with end trigger_
+Once the `Record` button is pressed, it will change to `Ready`. Press `Ready` to capture frames.
+> - Figure 5.3 illustrates an example of recording a video at 5000 fps with an `End` Trigger mode.
+> - Trigger mode selection is very important and should be chosen on a case-by-case basis. For example 'Start' trigger mode is the simplest, where the frames will be captured as soon as you hit Record-Ready. As soon as the user presses 'Ready', the camera will start recording the frames.
+> - However, the `End` trigger stores frames recorded before the user presses 'Ready'. For instance, notice in Figure 5.3, as soon as the user hit `Record` button, a bar on top-left corner goes green that means camera is capturing all the motion within its field of vision and as soon as the user hits `Ready` it will store the alst 2 sec of frames (the duration of recording will change depending upon the `Frame rate`).
+
+
 <img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV_cycle.png" width="600" />
 
-_Figure 5.2: PFV cycle_
-
-
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_frame_rate_shutter_resolution_trigger.gif" width="800" />
-
-_Figure 5.3: Function Panel_
-
-
-<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_example_trigger_end.gif" width="800" />
-
-_Figure 5.4: Example record with end trigger_
-
+_Figure 5.4: PFV cycle_
 
 
 # Sample Setup
