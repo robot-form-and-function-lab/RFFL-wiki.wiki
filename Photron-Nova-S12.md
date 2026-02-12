@@ -47,6 +47,12 @@ _Figure 3.1: Camera Specification_
 
 
 # Software
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/PFV%20title%20screen.png" width="100" />
+
+_Figure 5.1: PFV title screen_
+
+PFV is software used to control Photron FASTCAM high-speed cameras from a PC. If using on a personal computer, ensure you install `PFV4` or the latest version of the software. Alternatively, the lab computer is equipped with the software.
+
 
 
 # Sample Setup
@@ -59,5 +65,5 @@ _Figure 3.1: Camera Specification_
 
 
 > [!Caution]
-> - POINT 1
-> - POINT 2
+> - The minimum required connections to use the HSC are the power cable plugged into the `DC-IN` port, and the LAN cable in the `Gigabit Ethernet` port.
+> - 
