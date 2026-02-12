@@ -49,7 +49,8 @@ _Figure 3.1: Camera Specification_
 
 # Tripod
 
-## Set up tripod legs
+## Tripod angle adjustment
+<img src="https://github.com/robot-form-and-function-lab/RFFL-wiki/blob/main/Media%20(High%20Speed%20Camera)/gif_tripod%20angle.gif" width="400" />
 
 
 ## Camera mount
